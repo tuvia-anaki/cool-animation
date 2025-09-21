@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confetti Burst Animation Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        button, .btn, .button {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: #007bff;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #0056b3;
+        }
+        
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #545b62;
+        }
+        
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+        
+        .btn-success:hover {
+            background: #1e7e34;
+        }
+        
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+        
+        .btn-danger:hover {
+            background: #c82333;
+        }
+        
+        .btn-warning {
+            background: #ffc107;
+            color: #212529;
+        }
+        
+        .btn-warning:hover {
+            background: #e0a800;
+        }
+        
+        .btn-info {
+            background: #17a2b8;
+            color: white;
+        }
+        
+        .btn-info:hover {
+            background: #138496;
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #007bff;
+            color: #007bff;
+        }
+        
+        .btn-outline:hover {
+            background: #007bff;
+            color: white;
+        }
+        
+        .btn-large {
+            padding: 16px 32px;
+            font-size: 18px;
+        }
+        
+        .btn-small {
+            padding: 8px 16px;
+            font-size: 14px;
+        }
+        
+        .section {
+            margin: 40px 0;
+        }
+        
+        .section h2 {
+            color: #555;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        
+        .instructions {
+            background: #e7f3ff;
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid #007bff;
+            margin: 20px 0;
+        }
+        
+        .code {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            border: 1px solid #e9ecef;
+            overflow-x: auto;
+        }
+        
+        .link-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+        
+        .link-button:hover {
+            background: #0056b3;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .cart-button {
+            background: #28a745;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        
+        .cart-button:hover {
+            background: #1e7e34;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Confetti Burst Animation Test</h1>
+        
+        <div class="instructions">
+            <h3>How to Test:</h3>
+            <p>Hover over any button below to see the confetti burst effect! This demonstrates how the one-line snippet works.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Basic Buttons</h2>
+            <div class="button-grid">
+                <button class="btn-primary">Primary Button</button>
+                <button class="btn-secondary">Secondary Button</button>
+                <button class="btn-success">Success Button</button>
+                <button class="btn-danger">Danger Button</button>
+                <button class="btn-warning">Warning Button</button>
+                <button class="btn-info">Info Button</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Different Styles</h2>
+            <div class="button-grid">
+                <button class="btn-outline">Outline Button</button>
+                <button class="btn-large">Large Button</button>
+                <button class="btn-small">Small Button</button>
+                <button class="btn btn-primary">Bootstrap Style</button>
+                <button class="button btn-success">Custom Class</button>
+                <input type="submit" value="Submit Input" class="btn-primary">
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Link Buttons</h2>
+            <div class="button-grid">
+                <a href="#" class="link-button">Link Button</a>
+                <a href="#" role="button" class="btn-primary">Role Button</a>
+                <a href="#" class="cart-button">Add to Cart</a>
+                <a href="#" class="btn-success">Checkout</a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>One-Line Integration Code</h2>
+            <p>To add this confetti effect to your Shopify store, simply add this one line of code to your theme's <code>layout/theme.liquid</code> file before the closing <code>&lt;/head&gt;</code> tag:</p>
+            <div class="code">
+&lt;script src="https://your-domain.com/confetti-snippet.js"&gt;&lt;/script&gt;
+            </div>
+            <p><strong>That's it!</strong> All buttons on your store will now have the confetti burst effect on hover.</p>
+        </div>
+        
+        <div class="section">
+            <h2>Features</h2>
+            <ul>
+                <li>✅ Works with all button types (button, .btn, .button, input[type="submit"], etc.)</li>
+                <li>✅ Automatically handles dynamic content (AJAX loaded buttons)</li>
+                <li>✅ Compatible with Shopify themes and Theme Editor</li>
+                <li>✅ Lightweight and fast loading</li>
+                <li>✅ No configuration needed - works out of the box</li>
+                <li>✅ Responsive and mobile-friendly</li>
+                <li>✅ Prevents multiple initializations</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- This is the one-line snippet that would be added to a Shopify store -->
+    <script src="confetti-snippet.js"></script>
+</body>
+</html>
